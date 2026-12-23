@@ -1,0 +1,15 @@
+{
+  "domain": "vivab_atervinning",
+  "name": "Vivab återvinning",
+  "categories": ["local_services"],
+  "codeowners": ["@mattsfalco"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "dependencies": ["frontend", "http"],
+  "documentation": "https://github.com/mattsfalco/vivab",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mattsfalco/vivab/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

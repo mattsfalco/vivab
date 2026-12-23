@@ -1,0 +1,183 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hitta din adress",
+        "description": "Skriv en adress i Falkenberg eller Varberg som Vivab hämtar på. Du får se vad Vivab tömmer där innan den läggs till.",
+        "data": {
+          "query": "Adress"
+        },
+        "data_description": {
+          "query": "Gata och nummer, t.ex. Storgatan 10 A. Lägg till ett kommatecken och orten om gatan finns på flera orter, t.ex. Storgatan 4, Träslövsläge."
+        }
+      },
+      "reconfigure": {
+        "title": "Byt adress",
+        "description": "Skriv den nya adressen. Du får se vad Vivab tömmer där innan adressen byts. Adressens kalender och sensorer behåller sina entitets-id.",
+        "data": {
+          "query": "Adress"
+        },
+        "data_description": {
+          "query": "Gata och nummer, t.ex. Storgatan 10 A. Lägg till ett kommatecken och orten om gatan finns på flera orter, t.ex. Storgatan 4, Träslövsläge."
+        }
+      },
+      "address": {
+        "title": "Välj din adress",
+        "description": "{count} adresser matchar {query}. Vivab visar högst tio per kommun, så sök igen med husnumret om din saknas. När två ser likadana ut står Vivabs nummer för dem inom parentes.",
+        "data": {
+          "selection": "Adress"
+        }
+      },
+      "confirm": {
+        "title": "Är det här din adress?",
+        "description": "Du sökte på {query}. Vivab tömmer de här på **{address}**, {kommun}:\n\n{containers}",
+        "menu_options": {
+          "use_address": "Ja, använd adressen",
+          "search_again": "Nej, sök igen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Det gick inte att nå Vivabs hämtschema. Försök igen om en stund.",
+      "not_found": "Vivab har ingen adress som börjar så. Kontrollera stavningen, och skriv gata och nummer som på vivab.se.",
+      "no_containers": "Vivab har inget schemalagt på den här adressen.",
+      "unknown": "Ett oväntat fel inträffade"
+    },
+    "abort": {
+      "already_configured": "Den här adressen har redan lagts till",
+      "reconfigure_successful": "Adressen har bytts"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alternativ för Vivab återvinning",
+        "data": {
+          "advance_days": "Dagar före en hämtning att bli påmind",
+          "pictures": "Visa bilder på kärlen"
+        },
+        "data_description": {
+          "advance_days": "Sensorn Hämtning snart slås på så här många dagar före en hämtning, och då börjar även påminnelsen på kortet. 0 är samma dag.",
+          "pictures": "Kärlens sensorer visar en teckning av kärlet eller tanken i stället för en ikon."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "pickup_today": {
+        "name": "Hämtning idag"
+      },
+      "pickup_tomorrow": {
+        "name": "Hämtning imorgon"
+      },
+      "pickup_soon": {
+        "name": "Hämtning snart"
+      }
+    },
+    "calendar": {
+      "pickups": {
+        "name": "Hämtningar"
+      }
+    },
+    "event": {
+      "schedule_changes": {
+        "name": "Schemaändringar",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "container_added": "Kärl tillagt",
+              "container_removed": "Kärl borttaget",
+              "schedule_changed": "Schemat ändrat"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "next_pickup": {
+        "name": "Nästa hämtning"
+      },
+      "food_waste": {
+        "name": "Matavfall"
+      },
+      "food_waste_container": {
+        "name": "Matavfall ({container})"
+      },
+      "residual_waste": {
+        "name": "Restavfall"
+      },
+      "residual_waste_container": {
+        "name": "Restavfall ({container})"
+      },
+      "garden_waste": {
+        "name": "Trädgårdsavfall"
+      },
+      "garden_waste_container": {
+        "name": "Trädgårdsavfall ({container})"
+      },
+      "four_compartment_bin_1": {
+        "name": "Fyrfackskärl 1"
+      },
+      "four_compartment_bin_1_container": {
+        "name": "Fyrfackskärl 1 ({container})"
+      },
+      "four_compartment_bin_2": {
+        "name": "Fyrfackskärl 2"
+      },
+      "four_compartment_bin_2_container": {
+        "name": "Fyrfackskärl 2 ({container})"
+      },
+      "sludge": {
+        "name": "Slamtömning"
+      },
+      "sludge_container": {
+        "name": "Slamtömning ({container})"
+      },
+      "grease": {
+        "name": "Fettavskiljare"
+      },
+      "grease_container": {
+        "name": "Fettavskiljare ({container})"
+      },
+      "latrine": {
+        "name": "Latrin"
+      },
+      "latrine_container": {
+        "name": "Latrin ({container})"
+      },
+      "other": {
+        "name": "{content}"
+      },
+      "other_container": {
+        "name": "{content} ({container})"
+      }
+    }
+  },
+  "selector": {
+    "selection": {
+      "options": {
+        "search_again": "Ingen av dem, sök igen"
+      }
+    },
+    "pickup_note": {
+      "options": {
+        "preliminary": "Preliminärt: uträknat från det ordinarie schemat, och kan flyttas vid helger"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Det gick inte att läsa Vivabs hämtschema: {error}"
+    },
+    "no_containers": {
+      "message": "Vivab har inget schemalagt på {address}"
+    }
+  },
+  "issues": {
+    "no_containers": {
+      "title": "Vivab har inget schemalagt på {address}",
+      "description": "Vivab listar inte längre några kärl eller tankar på {address}. Om du har flyttat kan du ändra adressen under **Inställningar** > **Enheter och tjänster** > **Vivab återvinning**. Om du fortfarande har ett abonnemang, kontakta Vivabs kundservice."
+    }
+  }
+}

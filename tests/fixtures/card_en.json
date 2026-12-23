@@ -1,0 +1,791 @@
+{
+ "devices": {
+  "address": {
+   "id": "address",
+   "name": "Exempelvägen 12 A",
+   "name_by_user": null,
+   "manufacturer": "Vivab",
+   "model": "Exempelby, Varbergs kommun",
+   "identifiers": [
+    [
+     "vivab_atervinning",
+     "varberg_100001"
+    ]
+   ]
+  }
+ },
+ "entities": {
+  "binary_sensor.exempelvagen_12_a_pickup_soon": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_soon",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "pickup_soon"
+  },
+  "binary_sensor.exempelvagen_12_a_pickup_today": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_today",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "pickup_today"
+  },
+  "binary_sensor.exempelvagen_12_a_pickup_tomorrow": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_tomorrow",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "pickup_tomorrow"
+  },
+  "calendar.exempelvagen_12_a_pickups": {
+   "entity_id": "calendar.exempelvagen_12_a_pickups",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "pickups"
+  },
+  "event.exempelvagen_12_a_schedule_changes": {
+   "entity_id": "event.exempelvagen_12_a_schedule_changes",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "schedule_changes"
+  },
+  "sensor.exempelvagen_12_a_food_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_food_waste",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "food_waste"
+  },
+  "sensor.exempelvagen_12_a_four_compartment_bin_1": {
+   "entity_id": "sensor.exempelvagen_12_a_four_compartment_bin_1",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "four_compartment_bin_1"
+  },
+  "sensor.exempelvagen_12_a_four_compartment_bin_2": {
+   "entity_id": "sensor.exempelvagen_12_a_four_compartment_bin_2",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "four_compartment_bin_2"
+  },
+  "sensor.exempelvagen_12_a_garden_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_garden_waste",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "garden_waste"
+  },
+  "sensor.exempelvagen_12_a_next_pickup": {
+   "entity_id": "sensor.exempelvagen_12_a_next_pickup",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "next_pickup"
+  },
+  "sensor.exempelvagen_12_a_residual_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_residual_waste",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "residual_waste"
+  },
+  "sensor.exempelvagen_12_a_sludge_emptying_slamavskiljare_2_kbm": {
+   "entity_id": "sensor.exempelvagen_12_a_sludge_emptying_slamavskiljare_2_kbm",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "sludge_container"
+  },
+  "sensor.exempelvagen_12_a_sludge_emptying_sluten_tank_4_kbm": {
+   "entity_id": "sensor.exempelvagen_12_a_sludge_emptying_sluten_tank_4_kbm",
+   "device_id": "address",
+   "platform": "vivab_atervinning",
+   "translation_key": "sludge_container"
+  }
+ },
+ "states": {
+  "binary_sensor.exempelvagen_12_a_pickup_soon": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_soon",
+   "state": "off",
+   "attributes": {
+    "content_types": [],
+    "wastes": [],
+    "advance_days": 1,
+    "friendly_name": "Exempelvägen 12 A Pickup soon"
+   }
+  },
+  "binary_sensor.exempelvagen_12_a_pickup_today": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_today",
+   "state": "off",
+   "attributes": {
+    "content_types": [],
+    "wastes": [],
+    "friendly_name": "Exempelvägen 12 A Pickup today"
+   }
+  },
+  "binary_sensor.exempelvagen_12_a_pickup_tomorrow": {
+   "entity_id": "binary_sensor.exempelvagen_12_a_pickup_tomorrow",
+   "state": "off",
+   "attributes": {
+    "content_types": [],
+    "wastes": [],
+    "friendly_name": "Exempelvägen 12 A Pickup tomorrow"
+   }
+  },
+  "calendar.exempelvagen_12_a_pickups": {
+   "entity_id": "calendar.exempelvagen_12_a_pickups",
+   "state": "off",
+   "attributes": {
+    "message": "Four-compartment bin 1",
+    "all_day": true,
+    "start_time": "2026-12-23 00:00:00",
+    "end_time": "2026-12-24 00:00:00",
+    "location": "Exempelvägen 12 A, Exempelby",
+    "description": "Kärl 370 liter\nTorsdag jämn vecka",
+    "friendly_name": "Exempelvägen 12 A Pickups"
+   }
+  },
+  "event.exempelvagen_12_a_schedule_changes": {
+   "entity_id": "event.exempelvagen_12_a_schedule_changes",
+   "state": "unknown",
+   "attributes": {
+    "event_types": [
+     "container_added",
+     "container_removed",
+     "schedule_changed"
+    ],
+    "event_type": null,
+    "friendly_name": "Exempelvägen 12 A Schedule changes"
+   }
+  },
+  "sensor.exempelvagen_12_a_food_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_food_waste",
+   "state": "2026-12-23",
+   "attributes": {
+    "days_until": 3,
+    "container_id": "100003",
+    "content_type": "Mat",
+    "container_type": "Kärl 140 liter",
+    "waste": "food_waste",
+    "picture": "bin-brown",
+    "volume": "140 l",
+    "frequency": "Torsdag jämn vecka",
+    "subscription": "140l matavfallskärl helårstömning",
+    "count": 1,
+    "preliminary": false,
+    "pickups": [
+     {
+      "date": "2026-12-23"
+     },
+     {
+      "date": "2027-01-14",
+      "preliminary": true
+     },
+     {
+      "date": "2027-01-28",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-08",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-22",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-06",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-20",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-03",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-17",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-01",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-15",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-29",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-12",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-26",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-09",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-23",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-07",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-21",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-04",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-18",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-02",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-16",
+      "preliminary": true
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Food waste"
+   }
+  },
+  "sensor.exempelvagen_12_a_four_compartment_bin_1": {
+   "entity_id": "sensor.exempelvagen_12_a_four_compartment_bin_1",
+   "state": "2026-12-23",
+   "attributes": {
+    "days_until": 3,
+    "container_id": "100001",
+    "content_type": "Fyrfack 1",
+    "container_type": "Kärl 370 liter",
+    "waste": "four_compartment_bin_1",
+    "picture": "four-compartment-1",
+    "volume": "370 l",
+    "frequency": "Torsdag jämn vecka",
+    "subscription": "Helårshämtning 4-facks kärl 370l, varannan vecka",
+    "count": 1,
+    "contents": [
+     "food_waste",
+     "residual_waste",
+     "newspapers",
+     "coloured_glass"
+    ],
+    "preliminary": false,
+    "pickups": [
+     {
+      "date": "2026-12-23"
+     },
+     {
+      "date": "2027-01-14",
+      "preliminary": true
+     },
+     {
+      "date": "2027-01-28",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-08",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-22",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-06",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-20",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-03",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-17",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-01",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-15",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-29",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-12",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-26",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-09",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-23",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-07",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-21",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-04",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-18",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-02",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-16",
+      "preliminary": true
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Four-compartment bin 1"
+   }
+  },
+  "sensor.exempelvagen_12_a_four_compartment_bin_2": {
+   "entity_id": "sensor.exempelvagen_12_a_four_compartment_bin_2",
+   "state": "2027-01-14",
+   "attributes": {
+    "days_until": 25,
+    "container_id": "100002",
+    "content_type": "Fyrfack 2",
+    "container_type": "Kärl 370 liter",
+    "waste": "four_compartment_bin_2",
+    "picture": "four-compartment-2",
+    "volume": "370 l",
+    "frequency": "Torsdag var 4:e vecka startvecka 2",
+    "subscription": "Helårshämtning kärl 2, 370l hämtning en gång i månaden",
+    "count": 1,
+    "contents": [
+     "plastic_packaging",
+     "paper_packaging",
+     "metal_packaging",
+     "clear_glass"
+    ],
+    "preliminary": false,
+    "pickups": [
+     {
+      "date": "2027-01-14"
+     },
+     {
+      "date": "2027-02-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-08",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-06",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-03",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-01",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-29",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-26",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-23",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-21",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-18",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-16",
+      "preliminary": true
+     },
+     {
+      "date": "2028-01-13",
+      "preliminary": true
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Four-compartment bin 2"
+   }
+  },
+  "sensor.exempelvagen_12_a_garden_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_garden_waste",
+   "state": "2027-03-24",
+   "attributes": {
+    "days_until": 94,
+    "container_id": "100005",
+    "content_type": "Trädgård",
+    "container_type": "Kärl 240 liter",
+    "waste": "garden_waste",
+    "picture": "garden-bin",
+    "volume": "240 l",
+    "frequency": "Trädgårdsavfall 18ggr/år",
+    "subscription": "Trädgårdsavfallshämtning 18 ggr/år",
+    "count": 1,
+    "preliminary": false,
+    "pickups": [
+     {
+      "date": "2027-03-24"
+     },
+     {
+      "date": "2027-04-07",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-21",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-05",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-19",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-02",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-16",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-30",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-14",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-28",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-08",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-22",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-06",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-20",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-03",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-17",
+      "preliminary": true
+     },
+     {
+      "date": "2028-03-22",
+      "preliminary": true
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Garden waste"
+   }
+  },
+  "sensor.exempelvagen_12_a_next_pickup": {
+   "entity_id": "sensor.exempelvagen_12_a_next_pickup",
+   "state": "2026-12-23",
+   "attributes": {
+    "days_until": 3,
+    "content_types": [
+     "Fyrfack 1",
+     "Hushåll",
+     "Mat"
+    ],
+    "wastes": [
+     "four_compartment_bin_1",
+     "residual_waste",
+     "food_waste"
+    ],
+    "device_class": "date",
+    "friendly_name": "Exempelvägen 12 A Next pickup"
+   }
+  },
+  "sensor.exempelvagen_12_a_residual_waste": {
+   "entity_id": "sensor.exempelvagen_12_a_residual_waste",
+   "state": "2026-12-23",
+   "attributes": {
+    "days_until": 3,
+    "container_id": "100004",
+    "content_type": "Hushåll",
+    "container_type": "Kärl 190 liter",
+    "waste": "residual_waste",
+    "picture": "bin-blue",
+    "volume": "190 l",
+    "frequency": "Torsdag jämn vecka",
+    "subscription": "190l restavfallskärl helårstömning",
+    "count": 1,
+    "preliminary": false,
+    "pickups": [
+     {
+      "date": "2026-12-23"
+     },
+     {
+      "date": "2027-01-14",
+      "preliminary": true
+     },
+     {
+      "date": "2027-01-28",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-02-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-11",
+      "preliminary": true
+     },
+     {
+      "date": "2027-03-25",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-08",
+      "preliminary": true
+     },
+     {
+      "date": "2027-04-22",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-06",
+      "preliminary": true
+     },
+     {
+      "date": "2027-05-20",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-03",
+      "preliminary": true
+     },
+     {
+      "date": "2027-06-17",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-01",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-15",
+      "preliminary": true
+     },
+     {
+      "date": "2027-07-29",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-12",
+      "preliminary": true
+     },
+     {
+      "date": "2027-08-26",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-09",
+      "preliminary": true
+     },
+     {
+      "date": "2027-09-23",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-07",
+      "preliminary": true
+     },
+     {
+      "date": "2027-10-21",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-04",
+      "preliminary": true
+     },
+     {
+      "date": "2027-11-18",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-02",
+      "preliminary": true
+     },
+     {
+      "date": "2027-12-16",
+      "preliminary": true
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Residual waste"
+   }
+  },
+  "sensor.exempelvagen_12_a_sludge_emptying_slamavskiljare_2_kbm": {
+   "entity_id": "sensor.exempelvagen_12_a_sludge_emptying_slamavskiljare_2_kbm",
+   "state": "2027-09-27",
+   "attributes": {
+    "days_until": 281,
+    "container_id": "100006",
+    "content_type": "Slam",
+    "container_type": "Slamavskiljare 2 kbm",
+    "waste": "sludge",
+    "picture": "septic-tank",
+    "volume": "2 m³",
+    "frequency": "Vecka 39",
+    "subscription": "Slamavskiljare 2 kbm",
+    "count": 1,
+    "preliminary": false,
+    "last_day": "2027-10-03",
+    "weeks": "v. 39 2027",
+    "pickups": [
+     {
+      "date": "2027-09-27",
+      "last_day": "2027-10-03",
+      "weeks": "v. 39 2027"
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Sludge emptying (Slamavskiljare 2 kbm)"
+   }
+  },
+  "sensor.exempelvagen_12_a_sludge_emptying_sluten_tank_4_kbm": {
+   "entity_id": "sensor.exempelvagen_12_a_sludge_emptying_sluten_tank_4_kbm",
+   "state": "2027-03-15",
+   "attributes": {
+    "days_until": 85,
+    "container_id": "100007",
+    "content_type": "Slam",
+    "container_type": "Sluten tank 4 kbm",
+    "waste": "sludge",
+    "picture": "closed-tank",
+    "volume": "4 m³",
+    "frequency": "vecka 11",
+    "subscription": "Sluten tank 4 kbm",
+    "count": 1,
+    "preliminary": false,
+    "last_day": "2027-03-21",
+    "weeks": "v. 11 2027",
+    "pickups": [
+     {
+      "date": "2027-03-15",
+      "last_day": "2027-03-21",
+      "weeks": "v. 11 2027"
+     }
+    ],
+    "device_class": "date",
+    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.0",
+    "friendly_name": "Exempelvägen 12 A Sludge emptying (Sluten tank 4 kbm)"
+   }
+  }
+ }
+}

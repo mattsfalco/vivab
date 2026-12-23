@@ -1,0 +1,12 @@
+# Changelog
+
+## 1.0.0
+
+The first version, for Falkenberg and Varberg.
+
+- A sensor for each bin and tank with its next pickup, and one for the next pickup of anything.
+- Pickup today, pickup tomorrow, and pickup soon.
+- A calendar with a year of pickups. Vivab only tells the next one, so the later dates are worked out from the frequency, and marked as preliminary.
+- An event when Vivab moves a date, or adds or takes away a container.
+- Two dashboard cards, with a drawing of every container.
+- English and Swedish.
