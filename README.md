@@ -1,4 +1,4 @@
-# Vivab återvinning for Home Assistant
+# Vivab Waste Pickups for Home Assistant
 
 Know when Vivab empties your bins and tanks in Falkenberg and Varberg: a calendar, a sensor per container, a reminder the evening before, and a dashboard card with a drawing of every container.
 
