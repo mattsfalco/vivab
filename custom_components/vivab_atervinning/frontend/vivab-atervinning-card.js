@@ -8,7 +8,7 @@
  * vivab-atervinning-bin-card  One container, for a sections dashboard.
  */
 
-const CARD_VERSION = "1.0.0";
+const CARD_VERSION = "1.0.1";
 
 // While it starts, the Home Assistant frontend replaces window.customElements
 // and HTMLElement with a polyfill for scoped registries. This file often runs
@@ -56,7 +56,7 @@ const CARD_STRINGS = {
     nothingThatDay: "Nothing is collected on this day.",
     preliminary: "preliminary",
     noDevice:
-      "No address from Vivab \u00e5tervinning was found. Add the integration under Settings \u2192 Devices & services first.",
+      "No address from Vivab Waste Pickups was found. Add the integration under Settings \u2192 Devices & services first.",
     noEntity: "Choose a container in the settings of the card.",
     address: "Address",
     addressHelp: "The address to show. Empty for the first one.",
@@ -72,11 +72,11 @@ const CARD_STRINGS = {
     hide: "Containers to hide",
     container: "Container",
     name: "Name (empty for the name of the entity)",
-    overviewName: "Vivab \u00e5tervinning",
+    overviewName: "Vivab Waste Pickups",
     overviewDescription:
-      "When Vivab \u00e5tervinning empties the bins and tanks at your address, with a reminder the day before.",
-    binName: "Vivab \u00e5tervinning container",
-    binDescription: "When Vivab \u00e5tervinning next empties one bin or tank.",
+      "When Vivab empties the bins and tanks at your address, with a reminder the day before.",
+    binName: "Vivab Waste Pickups container",
+    binDescription: "When Vivab next empties one bin or tank.",
   },
   sv: {
     // What goes in the compartments of the four-compartment bins.
@@ -112,7 +112,7 @@ const CARD_STRINGS = {
     nothingThatDay: "Inget h\u00e4mtas den h\u00e4r dagen.",
     preliminary: "prelimin\u00e4rt",
     noDevice:
-      "Hittade ingen adress fr\u00e5n Vivab \u00e5tervinning. L\u00e4gg f\u00f6rst till integrationen under Inst\u00e4llningar \u2192 Enheter och tj\u00e4nster.",
+      "Hittade ingen adress fr\u00e5n Vivab Waste Pickups. L\u00e4gg f\u00f6rst till integrationen under Inst\u00e4llningar \u2192 Enheter och tj\u00e4nster.",
     noEntity: "V\u00e4lj ett k\u00e4rl i kortets inst\u00e4llningar.",
     address: "Adress",
     addressHelp: "Adressen att visa. Tomt f\u00f6r den f\u00f6rsta.",
@@ -128,11 +128,11 @@ const CARD_STRINGS = {
     hide: "K\u00e4rl att d\u00f6lja",
     container: "K\u00e4rl",
     name: "Namn (tomt f\u00f6r entitetens namn)",
-    overviewName: "Vivab \u00e5tervinning",
+    overviewName: "Vivab Waste Pickups",
     overviewDescription:
-      "N\u00e4r Vivab \u00e5tervinning t\u00f6mmer k\u00e4rl och brunnar p\u00e5 din adress, med en p\u00e5minnelse dagen innan.",
-    binName: "Vivab \u00e5tervinning, k\u00e4rl",
-    binDescription: "N\u00e4r Vivab \u00e5tervinning t\u00f6mmer ett k\u00e4rl eller en brunn n\u00e4sta g\u00e5ng.",
+      "N\u00e4r Vivab t\u00f6mmer k\u00e4rl och brunnar p\u00e5 din adress, med en p\u00e5minnelse dagen innan.",
+    binName: "Vivab Waste Pickups, k\u00e4rl",
+    binDescription: "N\u00e4r Vivab t\u00f6mmer ett k\u00e4rl eller en brunn n\u00e4sta g\u00e5ng.",
   },
 };
 
@@ -794,7 +794,7 @@ class VivabAtervinningCard extends VivabBaseCard {
     if (config.show_calendar) parts.push(this._calendarHtml(views, today, strings, locale));
 
     const title = config.title || deviceName(device);
-    const subtitle = [device.model, "Vivab \u00e5tervinning"].filter(Boolean).join(" \u00b7 ");
+    const subtitle = [device.model, "Vivab Waste Pickups"].filter(Boolean).join(" \u00b7 ");
     const header = config.show_header
       ? `<div class="header"><span class="mark">${MARK}</span><div class="header-text"><div class="title">${escapeHtml(
           title

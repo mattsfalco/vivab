@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- The integration and its cards are now called Vivab Waste Pickups. Entity IDs, automations and cards on your dashboards stay as they are.
+
 ## 1.0.0
 
 The first version, for Falkenberg and Varberg.

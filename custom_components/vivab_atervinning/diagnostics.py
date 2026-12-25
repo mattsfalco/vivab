@@ -1,4 +1,4 @@
-"""Diagnostics for Vivab återvinning, without the address."""
+"""Diagnostics for Vivab Waste Pickups, without the address."""
 
 from __future__ import annotations
 

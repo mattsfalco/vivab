@@ -51,7 +51,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Vivab återvinning options",
+        "title": "Vivab Waste Pickups options",
         "data": {
           "advance_days": "Days before a pickup to be reminded",
           "pictures": "Show pictures of the containers"
@@ -177,7 +177,7 @@
   "issues": {
     "no_containers": {
       "title": "Vivab has nothing scheduled at {address}",
-      "description": "Vivab lists no bins or tanks at {address} anymore. If you moved, reconfigure the address in **Settings** > **Devices & services** > **Vivab återvinning**. If you still have a subscription, contact Vivab customer service."
+      "description": "Vivab lists no bins or tanks at {address} anymore. If you moved, reconfigure the address in **Settings** > **Devices & services** > **Vivab Waste Pickups**. If you still have a subscription, contact Vivab customer service."
     }
   }
 }

@@ -51,7 +51,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Alternativ för Vivab återvinning",
+        "title": "Alternativ för Vivab Waste Pickups",
         "data": {
           "advance_days": "Dagar före en hämtning att bli påmind",
           "pictures": "Visa bilder på kärlen"
@@ -177,7 +177,7 @@
   "issues": {
     "no_containers": {
       "title": "Vivab har inget schemalagt på {address}",
-      "description": "Vivab listar inte längre några kärl eller tankar på {address}. Om du har flyttat kan du ändra adressen under **Inställningar** > **Enheter och tjänster** > **Vivab återvinning**. Om du fortfarande har ett abonnemang, kontakta Vivabs kundservice."
+      "description": "Vivab listar inte längre några kärl eller tankar på {address}. Om du har flyttat kan du ändra adressen under **Inställningar** > **Enheter och tjänster** > **Vivab Waste Pickups**. Om du fortfarande har ett abonnemang, kontakta Vivabs kundservice."
     }
   }
 }

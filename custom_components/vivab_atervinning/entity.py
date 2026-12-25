@@ -1,4 +1,4 @@
-"""Base entities for Vivab återvinning."""
+"""Base entities for Vivab Waste Pickups."""
 
 from __future__ import annotations
 

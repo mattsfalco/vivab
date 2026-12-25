@@ -189,7 +189,7 @@ test("shows a tile per container, the soonest first, with its picture", async ()
   assert.deepEqual(tiles(html()), [SV.first, SV.food, SV.residual, SV.second, SV.tank, SV.garden, SV.septic]);
   const text = textOf(html());
   assert.match(text, /Exempelvägen 12 A/);
-  assert.match(text, /Exempelby, Varbergs kommun · Vivab återvinning/);
+  assert.match(text, /Exempelby, Varbergs kommun · Vivab Waste Pickups/);
   // The address is not repeated in every name, and the container moves below it.
   assert.match(text, /Slamtömning Sluten tank 4 kbm 15–21 mars 2027 · v\. 11 Om 3 månader/);
   assert.match(text, /Matavfall Kärl 140 liter Ons 23 dec\. Imorgon/);
@@ -373,7 +373,7 @@ test("escapes the names it shows", async () => {
 
 test("says when no address is set up, or a sensor is unavailable", async () => {
   const empty = (await render({ hass: { states: {}, entities: {}, devices: {}, language: "en" } })).html();
-  assert.match(textOf(empty), /No address from Vivab återvinning was found/);
+  assert.match(textOf(empty), /No address from Vivab Waste Pickups was found/);
 
   const text = textOf(
     (await render({

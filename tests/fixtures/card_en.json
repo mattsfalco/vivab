@@ -270,7 +270,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Food waste"
    }
   },
@@ -401,7 +401,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Four-compartment bin 1"
    }
   },
@@ -484,7 +484,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Four-compartment bin 2"
    }
   },
@@ -581,7 +581,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Garden waste"
    }
   },
@@ -725,7 +725,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Residual waste"
    }
   },
@@ -754,7 +754,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Sludge emptying (Slamavskiljare 2 kbm)"
    }
   },
@@ -783,7 +783,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Sludge emptying (Sluten tank 4 kbm)"
    }
   }

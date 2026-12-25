@@ -1,4 +1,4 @@
-"""Shared fixtures for the Vivab återvinning tests.
+"""Shared fixtures for the Vivab Waste Pickups tests.
 
 The schedule in tests/fixtures holds real answers from Vivab, put together at a
 made-up address with made-up numbers.

@@ -1,4 +1,4 @@
-"""Data models for the Vivab återvinning schedule.
+"""Data models for the pickup schedule of Vivab.
 
 Vivab describes every container with a short Swedish text, like "Fyrfack 1" or
 "Slam", and the name of its container. The functions here turn that text into a

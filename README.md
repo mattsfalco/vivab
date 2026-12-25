@@ -71,7 +71,7 @@ Needs Home Assistant 2026.11 or newer.
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=mattsfalco&repository=vivab&category=integration)
 
 1. Select the badge above, and add the repository.
-2. Download **Vivab återvinning**.
+2. Download **Vivab Waste Pickups**.
 
 To install it by hand, copy `custom_components/vivab_atervinning` to the `custom_components` folder in your Home Assistant configuration folder, and restart Home Assistant.
 <!-- ha-marketplace:exclude-end -->
@@ -80,7 +80,7 @@ To install it by hand, copy `custom_components/vivab_atervinning` to the `custom
 
 [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=vivab_atervinning)
 
-Or go to **Settings** > **Devices & services** > **Add integration**, and search for **Vivab återvinning**.
+Or go to **Settings** > **Devices & services** > **Add integration**, and search for **Vivab Waste Pickups**.
 
 Type your address. Both kommuns are searched:
 
@@ -107,7 +107,7 @@ To change the address, after a move, select **Reconfigure** on the integration. 
 
 ## Dashboard cards
 
-The integration comes with two cards. Home Assistant loads them by itself, so there is no dashboard resource to add. Edit a dashboard, select **Add card**, and search for **Vivab återvinning**.
+The integration comes with two cards. Home Assistant loads them by itself, so there is no dashboard resource to add. Edit a dashboard, select **Add card**, and search for **Vivab Waste Pickups**.
 
 ### The address
 

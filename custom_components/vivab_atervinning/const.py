@@ -1,4 +1,4 @@
-"""Constants for the Vivab återvinning integration."""
+"""Constants for the Vivab Waste Pickups integration."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Final
 
 DOMAIN: Final = "vivab_atervinning"
 # Same as in manifest.json and the card, which a test checks.
-VERSION: Final = "1.0.0"
+VERSION: Final = "1.0.1"
 LOGGER = logging.getLogger(__package__)
 
 BASE_URL: Final = "https://minasidor.vivab.info"

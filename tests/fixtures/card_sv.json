@@ -276,7 +276,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Fyrfackskärl 1"
    }
   },
@@ -359,7 +359,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Fyrfackskärl 2"
    }
   },
@@ -484,7 +484,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Matavfall"
    }
   },
@@ -628,7 +628,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Restavfall"
    }
   },
@@ -657,7 +657,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Slamtömning (Slamavskiljare 2 kbm)"
    }
   },
@@ -686,7 +686,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Slamtömning (Sluten tank 4 kbm)"
    }
   },
@@ -783,7 +783,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.0",
+    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.1",
     "friendly_name": "Exempelvägen 12 A Trädgårdsavfall"
    }
   }

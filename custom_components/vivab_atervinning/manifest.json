@@ -1,6 +1,6 @@
 {
   "domain": "vivab_atervinning",
-  "name": "Vivab återvinning",
+  "name": "Vivab Waste Pickups",
   "categories": ["local_services"],
   "codeowners": ["@mattsfalco"],
   "config_flow": true,
@@ -11,5 +11,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/mattsfalco/vivab/issues",
   "requirements": [],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

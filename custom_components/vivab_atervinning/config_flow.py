@@ -1,4 +1,4 @@
-"""Config flow for Vivab återvinning."""
+"""Config flow for Vivab Waste Pickups."""
 
 from __future__ import annotations
 

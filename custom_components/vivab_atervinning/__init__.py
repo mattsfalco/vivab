@@ -1,4 +1,4 @@
-"""The Vivab återvinning integration.
+"""The Vivab Waste Pickups integration.
 
 Shows when Vivab empties the bins and tanks of an address in the kommuns of
 Falkenberg and Varberg.
