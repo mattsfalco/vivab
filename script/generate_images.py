@@ -15,7 +15,7 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-IMAGES = ROOT / "custom_components" / "vivab_atervinning" / "frontend" / "images"
+IMAGES = ROOT / "custom_components" / "vivab_waste_pickups" / "frontend" / "images"
 DOCS = ROOT / "docs" / "images"
 
 # Bins

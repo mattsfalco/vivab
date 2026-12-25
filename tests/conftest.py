@@ -22,8 +22,8 @@ from pytest_homeassistant_custom_component.test_util.aiohttp import (
     AiohttpClientMockResponse,
 )
 
-from custom_components.vivab_atervinning.api import API_PATH
-from custom_components.vivab_atervinning.const import BASE_URL, DOMAIN, KOMMUNS
+from custom_components.vivab_waste_pickups.api import API_PATH
+from custom_components.vivab_waste_pickups.const import BASE_URL, DOMAIN, KOMMUNS
 
 FIXTURES = Path(__file__).parent / "fixtures"
 FALKENBERG, VARBERG = (

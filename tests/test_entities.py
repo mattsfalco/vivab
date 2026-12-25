@@ -15,7 +15,7 @@ from pytest_homeassistant_custom_component.common import (
 )
 from pytest_homeassistant_custom_component.test_util.aiohttp import AiohttpClientMocker
 
-from custom_components.vivab_atervinning.const import UPDATE_INTERVAL, VERSION
+from custom_components.vivab_waste_pickups.const import UPDATE_INTERVAL, VERSION
 
 from .conftest import PREFIX, mock_site, schedule
 
@@ -80,7 +80,7 @@ async def test_a_bin(hass: HomeAssistant, entry: MockConfigEntry) -> None:
         "friendly_name": "Exempelvägen 12 A Four-compartment bin 1",
         "device_class": "date",
         "entity_picture": (
-            f"/vivab_atervinning/images/four-compartment-1.svg?v={VERSION}"
+            f"/vivab_waste_pickups/images/four-compartment-1.svg?v={VERSION}"
         ),
         "days_until": 3,
         "container_id": "100001",

@@ -17,13 +17,13 @@ import pytest
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 from pytest_homeassistant_custom_component.typing import ClientSessionGenerator
 
-from custom_components.vivab_atervinning import models
-from custom_components.vivab_atervinning.const import CARD_FILENAME, VERSION
+from custom_components.vivab_waste_pickups import models
+from custom_components.vivab_waste_pickups.const import CARD_FILENAME, VERSION
 from script.release_notes import release_notes
 
 from .conftest import FIXTURES
 
-INTEGRATION = Path(__file__).parent.parent / "custom_components" / "vivab_atervinning"
+INTEGRATION = Path(__file__).parent.parent / "custom_components" / "vivab_waste_pickups"
 CARD = INTEGRATION / "frontend" / CARD_FILENAME
 IMAGES = INTEGRATION / "frontend" / "images"
 
@@ -103,20 +103,20 @@ async def test_card_and_pictures_are_served(
     hass: HomeAssistant, entry: MockConfigEntry, hass_client: ClientSessionGenerator
 ) -> None:
     """The card loads by itself, with the version, and the pictures are served."""
-    assert f"/vivab_atervinning/{CARD_FILENAME}?v={VERSION}" in (
+    assert f"/vivab_waste_pickups/{CARD_FILENAME}?v={VERSION}" in (
         hass.data[DATA_EXTRA_MODULE_URL].urls
     )
     client = await hass_client()
-    response = await client.get(f"/vivab_atervinning/{CARD_FILENAME}")
+    response = await client.get(f"/vivab_waste_pickups/{CARD_FILENAME}")
     assert response.status == 200
-    assert "vivab-atervinning-card" in await response.text()
+    assert "vivab-waste-pickups-card" in await response.text()
 
-    response = await client.get("/vivab_atervinning/images/bin-brown.svg")
+    response = await client.get("/vivab_waste_pickups/images/bin-brown.svg")
     assert response.status == 200
     assert response.content_type == "image/svg+xml"
     assert "max-age" in response.headers.get("Cache-Control", "")
 
-    response = await client.get("/vivab_atervinning/images/../manifest.json")
+    response = await client.get("/vivab_waste_pickups/images/../manifest.json")
     assert response.status in (403, 404)
 
 

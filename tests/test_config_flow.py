@@ -15,9 +15,9 @@ import pytest
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 from pytest_homeassistant_custom_component.test_util.aiohttp import AiohttpClientMocker
 
-from custom_components.vivab_atervinning.config_flow import _schedule
-from custom_components.vivab_atervinning.const import DOMAIN
-from custom_components.vivab_atervinning.models import Container, Pickup
+from custom_components.vivab_waste_pickups.config_flow import _schedule
+from custom_components.vivab_waste_pickups.const import DOMAIN
+from custom_components.vivab_waste_pickups.models import Container, Pickup
 
 from .conftest import ENTRY_DATA, LABEL, PREFIX, UNIQUE_ID, mock_site, schedule
 
@@ -74,7 +74,7 @@ async def test_add_by_address(
 ) -> None:
     """An address is found however it is written, and its kommun too."""
     with patch(
-        "custom_components.vivab_atervinning.async_setup_entry", return_value=True
+        "custom_components.vivab_waste_pickups.async_setup_entry", return_value=True
     ) as setup:
         result = await _confirm(hass, await _search(hass, query))
         await hass.async_block_till_done()
@@ -125,7 +125,7 @@ async def test_search_again_from_the_address(
     assert suggested == {"query": "Exempelv"}
 
     with patch(
-        "custom_components.vivab_atervinning.async_setup_entry", return_value=True
+        "custom_components.vivab_waste_pickups.async_setup_entry", return_value=True
     ):
         result = await hass.config_entries.flow.async_configure(
             result["flow_id"], {"query": "Exempelvägen 12a"}
@@ -152,7 +152,7 @@ async def test_pick_one_of_several_addresses(
     assert selector["translation_key"] == "selection"
 
     with patch(
-        "custom_components.vivab_atervinning.async_setup_entry", return_value=True
+        "custom_components.vivab_waste_pickups.async_setup_entry", return_value=True
     ):
         result = await hass.config_entries.flow.async_configure(
             result["flow_id"], {"selection": "0"}
@@ -260,7 +260,7 @@ async def test_errors_and_trying_again(
 
     mock_site(aioclient_mock)
     with patch(
-        "custom_components.vivab_atervinning.async_setup_entry", return_value=True
+        "custom_components.vivab_waste_pickups.async_setup_entry", return_value=True
     ):
         result = await hass.config_entries.flow.async_configure(
             result["flow_id"], {"query": "Exempelvägen 12a"}
@@ -283,7 +283,7 @@ async def test_unexpected_error(
 ) -> None:
     """An error nobody expected is logged, and the form shown again."""
     with patch(
-        "custom_components.vivab_atervinning.config_flow.VivabClient.async_search",
+        "custom_components.vivab_waste_pickups.config_flow.VivabClient.async_search",
         side_effect=RuntimeError("boom"),
     ):
         result = await _search(hass, "Exempelvägen 12a")
@@ -311,7 +311,7 @@ async def test_errors_when_picking_an_address(
     assert result["errors"] == {"base": "cannot_connect"}
 
     with patch(
-        "custom_components.vivab_atervinning.config_flow.VivabClient.async_containers",
+        "custom_components.vivab_waste_pickups.config_flow.VivabClient.async_containers",
         side_effect=RuntimeError("boom"),
     ):
         result = await hass.config_entries.flow.async_configure(
@@ -478,7 +478,7 @@ async def test_options_turn_the_pictures_off(
     assert (
         hass.states.get(food)
         .attributes["entity_picture"]
-        .startswith("/vivab_atervinning/images/bin-brown.svg")
+        .startswith("/vivab_waste_pickups/images/bin-brown.svg")
     )
 
     result = await hass.config_entries.options.async_init(entry.entry_id)

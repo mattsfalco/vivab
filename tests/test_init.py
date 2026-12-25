@@ -15,7 +15,7 @@ from pytest_homeassistant_custom_component.common import (
 )
 from pytest_homeassistant_custom_component.test_util.aiohttp import AiohttpClientMocker
 
-from custom_components.vivab_atervinning.const import DOMAIN, UPDATE_INTERVAL
+from custom_components.vivab_waste_pickups.const import DOMAIN, UPDATE_INTERVAL
 
 from .conftest import PREFIX, UNIQUE_ID, mock_site, schedule
 

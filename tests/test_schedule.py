@@ -6,7 +6,7 @@ from datetime import date
 
 import pytest
 
-from custom_components.vivab_atervinning.schedule import (
+from custom_components.vivab_waste_pickups.schedule import (
     Rule,
     forecast,
     parse_next,

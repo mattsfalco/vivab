@@ -1,14 +1,14 @@
 /**
- * Vivab atervinning: dashboard cards for Home Assistant.
- * Bundled with the Vivab atervinning integration, which loads this file.
+ * Vivab Waste Pickups: dashboard cards for Home Assistant.
+ * Bundled with the Vivab Waste Pickups integration, which loads this file.
  *
- * vivab-atervinning-card      Everything at one address: a reminder the day
+ * vivab-waste-pickups-card      Everything at one address: a reminder the day
  *                           before, a tile per container, the coming dates
  *                           and a month calendar.
- * vivab-atervinning-bin-card  One container, for a sections dashboard.
+ * vivab-waste-pickups-bin-card  One container, for a sections dashboard.
  */
 
-const CARD_VERSION = "1.0.1";
+const CARD_VERSION = "1.1.0";
 
 // While it starts, the Home Assistant frontend replaces window.customElements
 // and HTMLElement with a polyfill for scoped registries. This file often runs
@@ -16,7 +16,7 @@ const CARD_VERSION = "1.0.1";
 // "Configuration error". So wait for the app, before any class or define call.
 await customElements.whenDefined("home-assistant");
 
-const DOMAIN = "vivab_atervinning";
+const DOMAIN = "vivab_waste_pickups";
 const IMAGES = `/${DOMAIN}/images`;
 
 // Texts of the cards. Letters outside ASCII are written as \u escapes, so the
@@ -668,7 +668,7 @@ class VivabBaseCard extends HTMLElement {
   }
 }
 
-class VivabAtervinningCard extends VivabBaseCard {
+class VivabWastePickupsCard extends VivabBaseCard {
   constructor() {
     super();
     this._monthOffset = 0;
@@ -965,7 +965,7 @@ class VivabAtervinningCard extends VivabBaseCard {
   }
 }
 
-class VivabAtervinningBinCard extends VivabBaseCard {
+class VivabWastePickupsBinCard extends VivabBaseCard {
   static getConfigForm() {
     return configForm([
       { name: "entity", required: true, selector: { entity: { filter: CONTAINER_FILTER } } },
@@ -1030,8 +1030,8 @@ const define = (name, element) => {
   if (!customElements.get || !customElements.get(name)) customElements.define(name, element);
 };
 
-define("vivab-atervinning-card", VivabAtervinningCard);
-define("vivab-atervinning-bin-card", VivabAtervinningBinCard);
+define("vivab-waste-pickups-card", VivabWastePickupsCard);
+define("vivab-waste-pickups-bin-card", VivabWastePickupsBinCard);
 
 // The card picker reads the names when it opens, in the language of the page.
 const describe = (type, name, description) => ({
@@ -1048,12 +1048,12 @@ const describe = (type, name, description) => ({
 
 window.customCards = window.customCards || [];
 window.customCards.push(
-  describe("vivab-atervinning-card", "overviewName", "overviewDescription"),
-  describe("vivab-atervinning-bin-card", "binName", "binDescription")
+  describe("vivab-waste-pickups-card", "overviewName", "overviewDescription"),
+  describe("vivab-waste-pickups-bin-card", "binName", "binDescription")
 );
 
 console.info(
-  `%c VIVAB-ATERVINNING-CARD %c v${CARD_VERSION} `,
+  `%c VIVAB-WASTE-PICKUPS-CARD %c v${CARD_VERSION} `,
   "color: #ffffff; background: #0055b8; font-weight: 700;",
   "color: #0055b8; background: #e6eef7; font-weight: 700;"
 );

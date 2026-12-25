@@ -9,13 +9,13 @@ import { test } from "node:test";
 import vm from "node:vm";
 
 const CARD = new URL(
-  "../custom_components/vivab_atervinning/frontend/vivab-atervinning-card.js",
+  "../custom_components/vivab_waste_pickups/frontend/vivab-waste-pickups-card.js",
   import.meta.url
 );
 // The card adds its version to the address of every picture.
 const { version: VERSION } = JSON.parse(
   readFileSync(
-    new URL("../custom_components/vivab_atervinning/manifest.json", import.meta.url),
+    new URL("../custom_components/vivab_waste_pickups/manifest.json", import.meta.url),
     "utf8"
   )
 );
@@ -131,7 +131,7 @@ function makeHass(language = "sv", { timeZone = "Europe/Stockholm", firstWeekday
   };
 }
 
-async function render({ type = "vivab-atervinning-card", config = {}, language = "sv", now, hass, ...options } = {}) {
+async function render({ type = "vivab-waste-pickups-card", config = {}, language = "sv", now, hass, ...options } = {}) {
   const { registry, context } = await load({ now });
   const card = new (registry.get(type))();
   card.setConfig(config);
@@ -160,11 +160,11 @@ const EN = {
 
 test("registers the cards, described in the language of the page", async () => {
   const { registry, context } = await load({ pageLanguage: "sv-SE" });
-  assert.deepEqual([...registry.keys()], ["vivab-atervinning-card", "vivab-atervinning-bin-card"]);
+  assert.deepEqual([...registry.keys()], ["vivab-waste-pickups-card", "vivab-waste-pickups-bin-card"]);
   const cards = context.window.customCards;
   assert.deepEqual(
     JSON.parse(JSON.stringify(cards.map((card) => card.type))),
-    ["vivab-atervinning-card", "vivab-atervinning-bin-card"]
+    ["vivab-waste-pickups-card", "vivab-waste-pickups-bin-card"]
   );
   assert.match(cards[0].description, /påminnelse dagen innan/);
   assert.ok(cards.every((card) => card.preview));
@@ -195,8 +195,8 @@ test("shows a tile per container, the soonest first, with its picture", async ()
   assert.match(text, /Matavfall Kärl 140 liter Ons 23 dec\. Imorgon/);
   // What goes in a four-compartment bin is told below it.
   assert.match(text, /Fyrfackskärl 1 Kärl 370 liter Matavfall, Restavfall, Tidningar, Färgat glas Ons 23 dec\. Imorgon/);
-  assert.ok(html().includes(`src="/vivab_atervinning/images/bin-brown.svg?v=${VERSION}"`));
-  assert.ok(html().includes(`src="/vivab_atervinning/images/closed-tank.svg?v=${VERSION}"`));
+  assert.ok(html().includes(`src="/vivab_waste_pickups/images/bin-brown.svg?v=${VERSION}"`));
+  assert.ok(html().includes(`src="/vivab_waste_pickups/images/closed-tank.svg?v=${VERSION}"`));
 });
 
 test("reminds the evening before to put the bins out", async () => {
@@ -398,8 +398,8 @@ test("shows the address the card is set to", async () => {
     },
   });
   const { registry } = await load();
-  const card = new (registry.get("vivab-atervinning-card"))();
-  assert.deepEqual({ ...registry.get("vivab-atervinning-card").getStubConfig(hass) }, { device_id: "address" });
+  const card = new (registry.get("vivab-waste-pickups-card"))();
+  assert.deepEqual({ ...registry.get("vivab-waste-pickups-card").getStubConfig(hass) }, { device_id: "address" });
   card.setConfig({ device_id: "address", title: "Hemma" });
   card.hass = hass;
   assert.match(textOf(card.shadowRoot.innerHTML), /Hemma Exempelby/);
@@ -410,18 +410,18 @@ test("shows the address the card is set to", async () => {
 });
 
 test("shows one container on the bin card", async () => {
-  const { html, registry } = await render({ type: "vivab-atervinning-bin-card", config: { entity: SV.tank } });
+  const { html, registry } = await render({ type: "vivab-waste-pickups-bin-card", config: { entity: SV.tank } });
   assert.match(textOf(html()), /Slamtömning 15–21 mars 2027 · v\. 11 Om 3 månader/);
   assert.ok(html().includes("closed-tank.svg"));
   assert.deepEqual(
-    { ...registry.get("vivab-atervinning-bin-card").getStubConfig(makeHass("sv")) },
+    { ...registry.get("vivab-waste-pickups-bin-card").getStubConfig(makeHass("sv")) },
     { entity: SV.first }
   );
 
-  const named = await render({ type: "vivab-atervinning-bin-card", config: { entity: SV.food, name: "Bruna" } });
+  const named = await render({ type: "vivab-waste-pickups-bin-card", config: { entity: SV.food, name: "Bruna" } });
   assert.match(textOf(named.html()), /Bruna Ons 23 dec\. Imorgon/);
 
-  const none = await render({ type: "vivab-atervinning-bin-card", config: {} });
+  const none = await render({ type: "vivab-waste-pickups-bin-card", config: {} });
   assert.match(textOf(none.html()), /Välj ett kärl/);
 });
 
@@ -430,7 +430,7 @@ const labels = (form) => Object.fromEntries(form.schema.map((item) => [item.name
 
 test("the settings of the card are a form of Home Assistant", async () => {
   const { registry } = await load({ pageLanguage: "sv" });
-  const Card = registry.get("vivab-atervinning-card");
+  const Card = registry.get("vivab-waste-pickups-card");
   assert.equal(Card.getConfigElement, undefined);
   const form = Card.getConfigForm();
   assert.deepEqual(labels(form), {
@@ -456,7 +456,7 @@ test("the settings of the card are a form of Home Assistant", async () => {
 
 test("the settings of the bin card are a container and a name", async () => {
   const { registry } = await load({ pageLanguage: "en" });
-  const form = registry.get("vivab-atervinning-bin-card").getConfigForm();
+  const form = registry.get("vivab-waste-pickups-bin-card").getConfigForm();
   assert.deepEqual(labels(form), {
     entity: "Container",
     name: "Name (empty for the name of the entity)",
@@ -469,5 +469,5 @@ test("follows the language of the page when it is set after the card has loaded"
   assert.match(card.description, /empties the bins/);
   context.document.documentElement.lang = "sv";
   assert.match(card.description, /tömmer kärl/);
-  assert.equal(labels(registry.get("vivab-atervinning-card").getConfigForm()).device_id, "Adress");
+  assert.equal(labels(registry.get("vivab-waste-pickups-card").getConfigForm()).device_id, "Adress");
 });

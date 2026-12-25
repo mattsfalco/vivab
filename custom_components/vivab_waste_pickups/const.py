@@ -6,9 +6,9 @@ from datetime import timedelta
 import logging
 from typing import Final
 
-DOMAIN: Final = "vivab_atervinning"
+DOMAIN: Final = "vivab_waste_pickups"
 # Same as in manifest.json and the card, which a test checks.
-VERSION: Final = "1.0.1"
+VERSION: Final = "1.1.0"
 LOGGER = logging.getLogger(__package__)
 
 BASE_URL: Final = "https://minasidor.vivab.info"
@@ -47,5 +47,5 @@ MAX_LISTED_PICKUPS: Final = 60
 
 # Where the card and the container pictures are served.
 URL_BASE: Final = f"/{DOMAIN}"
-CARD_FILENAME: Final = "vivab-atervinning-card.js"
+CARD_FILENAME: Final = "vivab-waste-pickups-card.js"
 IMAGES_URL: Final = f"{URL_BASE}/images"

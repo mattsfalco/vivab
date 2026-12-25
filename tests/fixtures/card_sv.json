@@ -8,7 +8,7 @@
    "model": "Exempelby, Varbergs kommun",
    "identifiers": [
     [
-     "vivab_atervinning",
+     "vivab_waste_pickups",
      "varberg_100001"
     ]
    ]
@@ -18,79 +18,79 @@
   "binary_sensor.exempelvagen_12_a_hamtning_idag": {
    "entity_id": "binary_sensor.exempelvagen_12_a_hamtning_idag",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "pickup_today"
   },
   "binary_sensor.exempelvagen_12_a_hamtning_imorgon": {
    "entity_id": "binary_sensor.exempelvagen_12_a_hamtning_imorgon",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "pickup_tomorrow"
   },
   "binary_sensor.exempelvagen_12_a_hamtning_snart": {
    "entity_id": "binary_sensor.exempelvagen_12_a_hamtning_snart",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "pickup_soon"
   },
   "calendar.exempelvagen_12_a_hamtningar": {
    "entity_id": "calendar.exempelvagen_12_a_hamtningar",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "pickups"
   },
   "event.exempelvagen_12_a_schemaandringar": {
    "entity_id": "event.exempelvagen_12_a_schemaandringar",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "schedule_changes"
   },
   "sensor.exempelvagen_12_a_fyrfackskarl_1": {
    "entity_id": "sensor.exempelvagen_12_a_fyrfackskarl_1",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "four_compartment_bin_1"
   },
   "sensor.exempelvagen_12_a_fyrfackskarl_2": {
    "entity_id": "sensor.exempelvagen_12_a_fyrfackskarl_2",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "four_compartment_bin_2"
   },
   "sensor.exempelvagen_12_a_matavfall": {
    "entity_id": "sensor.exempelvagen_12_a_matavfall",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "food_waste"
   },
   "sensor.exempelvagen_12_a_nasta_hamtning": {
    "entity_id": "sensor.exempelvagen_12_a_nasta_hamtning",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "next_pickup"
   },
   "sensor.exempelvagen_12_a_restavfall": {
    "entity_id": "sensor.exempelvagen_12_a_restavfall",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "residual_waste"
   },
   "sensor.exempelvagen_12_a_slamtomning_slamavskiljare_2_kbm": {
    "entity_id": "sensor.exempelvagen_12_a_slamtomning_slamavskiljare_2_kbm",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "sludge_container"
   },
   "sensor.exempelvagen_12_a_slamtomning_sluten_tank_4_kbm": {
    "entity_id": "sensor.exempelvagen_12_a_slamtomning_sluten_tank_4_kbm",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "sludge_container"
   },
   "sensor.exempelvagen_12_a_tradgardsavfall": {
    "entity_id": "sensor.exempelvagen_12_a_tradgardsavfall",
    "device_id": "address",
-   "platform": "vivab_atervinning",
+   "platform": "vivab_waste_pickups",
    "translation_key": "garden_waste"
   }
  },
@@ -276,7 +276,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-1.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/four-compartment-1.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Fyrfackskärl 1"
    }
   },
@@ -359,7 +359,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/four-compartment-2.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/four-compartment-2.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Fyrfackskärl 2"
    }
   },
@@ -484,7 +484,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-brown.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/bin-brown.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Matavfall"
    }
   },
@@ -628,7 +628,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/bin-blue.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/bin-blue.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Restavfall"
    }
   },
@@ -657,7 +657,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/septic-tank.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/septic-tank.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Slamtömning (Slamavskiljare 2 kbm)"
    }
   },
@@ -686,7 +686,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/closed-tank.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/closed-tank.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Slamtömning (Sluten tank 4 kbm)"
    }
   },
@@ -783,7 +783,7 @@
      }
     ],
     "device_class": "date",
-    "entity_picture": "/vivab_atervinning/images/garden-bin.svg?v=1.0.1",
+    "entity_picture": "/vivab_waste_pickups/images/garden-bin.svg?v=1.1.0",
     "friendly_name": "Exempelvägen 12 A Trädgårdsavfall"
    }
   }

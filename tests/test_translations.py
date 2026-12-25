@@ -9,10 +9,10 @@ from typing import Any
 
 import pytest
 
-from custom_components.vivab_atervinning.const import CARD_FILENAME
-from custom_components.vivab_atervinning.models import CONTENTS, Waste
+from custom_components.vivab_waste_pickups.const import CARD_FILENAME
+from custom_components.vivab_waste_pickups.models import CONTENTS, Waste
 
-INTEGRATION = Path(__file__).parent.parent / "custom_components" / "vivab_atervinning"
+INTEGRATION = Path(__file__).parent.parent / "custom_components" / "vivab_waste_pickups"
 LANGUAGES = ["en", "sv"]
 
 

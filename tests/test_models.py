@@ -11,15 +11,15 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 import pytest
 from pytest_homeassistant_custom_component.test_util.aiohttp import AiohttpClientMocker
 
-from custom_components.vivab_atervinning.api import (
+from custom_components.vivab_waste_pickups.api import (
     VivabClient,
     VivabConnectionError,
     normalize_query,
     parse_address,
     parse_container,
 )
-from custom_components.vivab_atervinning.coordinator import schedule_changes
-from custom_components.vivab_atervinning.models import (
+from custom_components.vivab_waste_pickups.coordinator import schedule_changes
+from custom_components.vivab_waste_pickups.models import (
     Address,
     Container,
     Pickup,

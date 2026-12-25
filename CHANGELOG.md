@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- The integration has a new ID, `vivab_waste_pickups`, and the cards are `vivab-waste-pickups-card` and `vivab-waste-pickups-bin-card`. If you installed 1.0.0 or 1.0.1, remove the integration first, install this version, and set up your address again.
+
 ## 1.0.1
 
 - The integration and its cards are now called Vivab Waste Pickups. Entity IDs, automations and cards on your dashboards stay as they are.

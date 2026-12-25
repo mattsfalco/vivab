@@ -44,7 +44,7 @@ jobs:
       - name: Release a new version
         if: steps.checks.outputs.ready == 'true'
         run: |
-          version=$(jq -er .version custom_components/vivab_atervinning/manifest.json)
+          version=$(jq -er .version custom_components/vivab_waste_pickups/manifest.json)
           released=$(gh api --paginate "repos/$GH_REPO/releases" --jq '.[].tag_name')
           if grep -Fxq -- "$version" <<< "$released"; then
             echo "$version is already released"

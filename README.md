@@ -73,12 +73,12 @@ Needs Home Assistant 2026.11 or newer.
 1. Select the badge above, and add the repository.
 2. Download **Vivab Waste Pickups**.
 
-To install it by hand, copy `custom_components/vivab_atervinning` to the `custom_components` folder in your Home Assistant configuration folder, and restart Home Assistant.
+To install it by hand, copy `custom_components/vivab_waste_pickups` to the `custom_components` folder in your Home Assistant configuration folder, and restart Home Assistant.
 <!-- ha-marketplace:exclude-end -->
 
 ## Set up
 
-[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=vivab_atervinning)
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=vivab_waste_pickups)
 
 Or go to **Settings** > **Devices & services** > **Add integration**, and search for **Vivab Waste Pickups**.
 
@@ -114,7 +114,7 @@ The integration comes with two cards. Home Assistant loads them by itself, so th
 A reminder the evening before, a tile per container with its drawing and a countdown, the coming pickups, and a month calendar. Select a container to see its history, and a day in the calendar to see what happens then.
 
 ```yaml
-type: custom:vivab-atervinning-card
+type: custom:vivab-waste-pickups-card
 device_id: ""          # optional, the first address when empty
 title: ""              # optional, the street when empty
 show_header: true      # optional
@@ -141,7 +141,7 @@ The reminder shows the day before a pickup, or [as many days before as you choos
 A small card for one bin or tank, for a sections dashboard.
 
 ```yaml
-type: custom:vivab-atervinning-bin-card
+type: custom:vivab-waste-pickups-bin-card
 entity: sensor.storgatan_10_a_sludge_emptying
 name: ""               # optional, the name of the entity when empty
 ```
@@ -150,7 +150,7 @@ name: ""               # optional, the name of the entity when empty
 
 ### The drawings
 
-Every container type has its own drawing, in blue, with the Swedish sorting signs. They are served by Home Assistant at `/vivab_atervinning/images/<picture>.svg`, so you can use them in other cards too, with the `picture` attribute of a sensor.
+Every container type has its own drawing, in blue, with the Swedish sorting signs. They are served by Home Assistant at `/vivab_waste_pickups/images/<picture>.svg`, so you can use them in other cards too, with the `picture` attribute of a sensor.
 
 <img src="https://raw.githubusercontent.com/mattsfalco/vivab/main/docs/images/containers.png" alt="The thirteen drawings: the two four-compartment bins, bins for food waste, residual waste, garden waste and other waste, a 660 litre container, a latrine container, a septic tank, a closed tank, a small treatment plant, a phosphorus trap, and a grease trap." width="760">
 

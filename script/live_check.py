@@ -25,12 +25,12 @@ import aiohttp
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from custom_components.vivab_atervinning.api import (  # noqa: E402
+from custom_components.vivab_waste_pickups.api import (  # noqa: E402
     VivabClient,
     normalize_query,
 )
-from custom_components.vivab_atervinning.config_flow import _in_town  # noqa: E402
-from custom_components.vivab_atervinning.models import Address, Waste  # noqa: E402
+from custom_components.vivab_waste_pickups.config_flow import _in_town  # noqa: E402
+from custom_components.vivab_waste_pickups.models import Address, Waste  # noqa: E402
 
 RECORDED = ROOT / "tests" / "fixtures" / "schedule.json"
 
